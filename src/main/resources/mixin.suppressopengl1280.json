@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "minVersion": "0.7.11",
+  "package": "com.hirrao.suppressopengl1280.mixins",
+  "refmap": "mixins.suppressopengl1280.refmap.json",
+  "target": "@env(DEFAULT)",
+  "compatibilityLevel": "JAVA_8",
+  "client": [
+    "MixinOpenGL"
+  ]
+}
